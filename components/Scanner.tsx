@@ -12,7 +12,9 @@ export default function Scanner() {
     // 3. Asignar el stream a videoRef.current.srcObject
     const accessCamera = async() => {
       const cameraStream = await navigator.mediaDevices.getUserMedia({ video: true })
-      videoRef.current.srcObject = cameraStream
+      if (videoRef.current) {
+        videoRef.current.srcObject = cameraStream;
+      }
     }
     accessCamera()
     return
