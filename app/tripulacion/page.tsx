@@ -22,11 +22,10 @@ export default function TripulacionPage() {
   }, [])
   return (
     <div className="p-8">
-      <Navbar/>
-      {
+      <div className="flex justify-between bg-black text-emerald-500">
         <h1 className="text-3xl font-bold text-emerald-500 mb-8">MANIFIESTO DE TRIPULACIÓN</h1>
         <BatteryIndicator/>{}
-      }
+      </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {/* Renderizado de Cards aquí */}
